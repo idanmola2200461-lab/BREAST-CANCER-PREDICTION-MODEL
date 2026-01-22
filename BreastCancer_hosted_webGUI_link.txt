@@ -1,0 +1,6 @@
+Name: David Dekah Ibrahim
+Matric Number: 22CD032131
+Machine Learning Algorithm Used: Logistic Regression
+Model Persistence Method: Joblib
+Live URL: https://breast-cancer-prediction-system-cbzyopuwgsq97jqcgjhxnh.streamlit.app
+GitHub Repository: https://github.com/Dekah101/Breast-Cancer-Prediction-System
